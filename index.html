@@ -80,7 +80,7 @@
 
 </head>
 <body>
-    <a id="github-ribbon" href="https://github.com/janpaepke/ScrollMagic"><img src="https://github-camo.global.ssl.fastly.net/52760788cde945287fbb584134c4cbc2bc36f904/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f77686974655f6666666666662e706e67" alt="Fork me on GitHub" data-canonical-src="https://s3.amazonaws.com/github/ribbons/forkme_right_white_ffffff.png"></a>
+
 
 
     <div id="content-wrapper">
@@ -147,7 +147,7 @@
                     "cdnjs.cloudflare.com/ajax/libs/ScrollMagic/%version%/plugins/debug.addIndicators.min.js",
                 ];
                 var cdnCode = cdnLinks.map(function(link) {
-                    return '<script src="//' + link.replace(/%version%/gim, ScrollMagic.version) + '"></script' + '>';
+                    return '<script src="//' + link.replace(/%version%/gim, ScrollMagic.version) + '"><\/script>';
                 }).join("\n");
 
                 $("<pre>").text(cdnCode).appendTo("#get-it-now code.cdn");
@@ -161,7 +161,7 @@
                     <a href="#" class="has-code active" data-code="cdn">CDN</a>
                     <a href="#" class="has-code" data-code="bower">Bower</a>
                     <a href="#" class="has-code" data-code="npm">NPM</a>
-                    <a href="#" class="has-code" data-code="download">Download</a>
+
                 </div>
                 <div id="get-it-now">
                     <code class="cdn active item">
@@ -172,10 +172,7 @@
                     <code class="npm item">
                         npm install scrollmagic
                     </code>
-                    <div class="item download">
-                        <a href="https://github.com/janpaepke/ScrollMagic/zipball/master"><i class="fa fa-download"></i> Download (zip)</a>
-                        <a href="https://github.com/janpaepke/ScrollMagic/tarball/master"><i class="fa fa-download"></i> Download (tar)</a>
-                    </div>
+
                 </div>
                 <img class="tophat" src="assets/img/demo_tophat.png">
                 <img class="wand" src="assets/img/demo_wand.png">
@@ -316,99 +313,9 @@
                     <li>add callbacks at specific scroll positions or while scrolling past a specific section, passing a progress parameter.</li>
                 </ul>
                 <p>
-                    Download your copy now in form of a <a href="https://github.com/janpaepke/ScrollMagic/zipball/master">ZIP Package</a> or visit the <a href="https://github.com/janpaepke/ScrollMagic/tree/development#availability">GitHub project page</a> to find out about other sources.<br>
+                    Hello World: A Normal Life is Boring
                 </p>
-                <h3>Help</h3>
-                <p>
-                    <b>To learn more about ScrollMagic check out the <a href="examples/index.html">the examples</a> and read <a href="docs/index.html">the documentation</a>.</b>
-                </p>
-                <p>
-                    Should you run into any problems when using ScrollMagic, please follow the <a href="https://github.com/janpaepke/ScrollMagic/blob/development/CONTRIBUTING.md#troubleshooting">troubleshooting guide</a> before posting your question in the <a href="https://github.com/janpaepke/ScrollMagic/issues">GitHub issues section</a>.
-                </p>
-                <p>
-                    In case you're in a hurry or the above methods don't work, you can get personalized 1:1 support from me here:<br>
-                </p>
-                <a href="https://nerdpool.io/support/scrollmagic?utm_source=sm.io&utm_medium=btn" title="Get personal live support"><img src="https://cdn.nerdpool.io/np-btn-support-blue.png" style="height: 60px" height="60" alt="Request personal live support"></a>
-                <h3>About</h3>
-                <p>
-                    ScrollMagic is a complete rewrite of its predecessor <a href="https://github.com/johnpolacek/superscrollorama" target="_blank">Superscrollorama</a> by <a href="http://johnpolacek.com">John Polacek</a>.<br>
-                    A plugin-based architecture offers easy customizability and extendability.
-                </p>
-                <p>
-                    ScrollMagic was developed with these principles in mind:
-                </p>
-                <ul>
-                    <li>optimized performance</li>
-                    <li>lightweight (6KB gzipped)</li>
-                    <li>flexibility and extendibility</li>
-                    <li>mobile compatibility</li>
-                    <li>event management</li>
-                    <li>support for responsive web design</li>
-                    <li>object oriented programming and object chaining</li>
-                    <li>readable, centralized code and intuitive development</li>
-                    <li>support for both scroll directions (even different on one page)</li>
-                    <li>support for scrolling inside div containers (even multiple on one page)</li>
-                    <li>extensive debugging and logging capabilities</li>
-                    <li>detailed documentation</li>
-                    <li>many application examples</li>
-                </ul>
-                <h3>Made with ScrollMagic</h3>
-                <p>
-                    Check out these amazing websites that were created using ScrollMagic.
-                </p>
-                <div id="madewith" class="clearfix">
-                    <a href="http://alfredservice.com" target="_blank" title="alfred">
-                        <img src="assets/img/madewith_alfred.jpg" alt="">
-                    </a>
-                    <a href="https://digital.scotch.io" target="_blank" title="Scotch Digital">
-                        <img src="assets/img/madewith_scotchdigital.jpg" alt="">
-                    </a>
-                    <a href="http://www.viko.net" target="_blank" title="viko">
-                        <img src="assets/img/madewith_viko.jpg" alt="">
-                    </a>
-                    <a href="https://www.tinkapp.com/en/" target="_blank" title="tink">
-                        <img src="assets/img/madewith_tink.jpg" alt="">
-                    </a>
-                    <a href="http://buntspenden.bleech.de/" target="_blank" title="Bunt Spenden">
-                        <img src="assets/img/madewith_buntspenden.jpg" alt="">
-                    </a>
-                    <a href="http://www.flyacts.com/multi-channel-app/" target="_blank" title="Multi Channel App">
-                        <img src="assets/img/madewith_flyacts.jpg" alt="">
-                    </a>
-                    <a href="http://www.lempens-design.com/" target="_blank" title="Sébastien Lempens Design">
-                        <img src="assets/img/madewith_sebastienlempens.jpg" alt="">
-                    </a>
-                    <a href="https://developers.google.com/cardboard/" target="_blank" title="The Google Cardboard Project">
-                        <img src="assets/img/madewith_googlecardboard.jpg" alt="">
-                    </a>
-                    <a href="http://www.appliancetecltd.com" target="_blank" title="Appliance Tec Limited">
-                        <img src="assets/img/madewith_appliancetec.jpg" alt="">
-                    </a>
-                    <a href="http://www.framescollection.com/tunnelrats.html" target="_blank" title="Frames Collection Edition 2: Tunnel Rats">
-                        <img src="assets/img/madewith_framescollection.jpg" alt="">
-                    </a>
-                </div>
-                <h3>Credits</h3>
-                <p>
-                    ScrollMagic © <a href="http://www.janpaepke.de" target="_blank">Jan Paepke</a> <a href="https://twitter.com/janpaepke" class="twitter-follow-button" data-show-count="false">follow @janpaepke</a>
-                </p>
-                <p>
-                    Demo Page made by <a href="https://scotch.io/" target="_blank">Nicholas Cerminara</a> from <a href="https://twitter.com/scotch_io" class="twitter-follow-button" data-show-count="false">@scotch_io</a>
-                </p>
-                <p>
-                    <a href="https://github.com/janpaepke/ScrollMagic/blob/master/LICENSE.md">License Information</a>
-                </p>
-                <a id="donate" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8BJC8B58XHKLL" target="_blank"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif"></a>
-                <h3>Support ScrollMagic</h3>
-                <p>
-                    Maintaining and updating ScrollMagic takes up a lot of my time. To be able to provide the project with the attention it deserves, I decided to experiment with including ads (feedback &amp; evaluation pending).
-                </p>
-                <p>
-                    If the plugin saved you some time or helped you to create something awesome, please consider making use of the donate button above. Or you could have a closer look at the message from our sponsor below.
-                </p>
-                <p>
-                    Thank you!
-                </p>
+
             </div>
             <script async type="text/javascript" src="https://cdn.carbonads.com/carbon.js?serve=CE7DCKJY&placement=scrollmagicio" id="_carbonads_js"></script>
             <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
@@ -461,14 +368,7 @@
                         .add(TweenMax.from("#hatcontainer #bunny .eye", 0.001, {display: "none", delay: 3}))
                     );
 
-                // donate btn
-                new ScrollMagic.Scene({
-                        triggerElement: "#info #donate",
-                        offset: 50
-                    })
-                    .addTo(controller)
-                    .triggerHook("onEnter")
-                    .setTween(TweenMax.from("#info #donate img", 0.5, {scale: 0, ease: Elastic.easeOut, delay: 0.5}));
+
             </script>
         </section>
     </div>
