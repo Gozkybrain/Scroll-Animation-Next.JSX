@@ -10,6 +10,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="shortcut icon" href="/assets/img/favicon.ico" type="image/x-icon" />
         <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon-precomposed.png" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}

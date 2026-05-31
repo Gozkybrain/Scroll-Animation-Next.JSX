@@ -79,7 +79,7 @@
 		return this.html(text.replace(what, replace));
 	};
 	// change behaviour of anchor links to scroll instead of jump
-	$(document).on('click touchend', 'a[href^=#]', function(e) {
+	$(document).on('click touchend', 'a[href^="#"]', function(e) {
 		var id = $(this).attr('href'),
 			$elem = $(id);
 		if ($elem.length > 0) {
