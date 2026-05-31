@@ -2,6 +2,7 @@
 
 import { useEffect } from 'react';
 
+
 export default function Page() {
   useEffect(() => {
     // Only run on client after mount, so dependencies like jQuery, TweenMax, ScrollMagic are loaded.
